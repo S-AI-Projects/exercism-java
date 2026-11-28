@@ -1,0 +1,67 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build
+
+> Task :compileJava
+Caught exception: Could not start the FSEvents stream: /private/var/folders/33/sfx8t4_x5sn5zcs437sz67_80000gn/T/R58-T030-28iw5ka3/grep
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test
+
+GrepToolTest > Multiple files, no matches, various flags PASSED
+
+GrepToolTest > Multiple files, several matches, no flags PASSED
+
+GrepToolTest > Multiple files, several matches, inverted flag PASSED
+
+GrepToolTest > Multiple files, several matches, print line numbers flag PASSED
+
+GrepToolTest > Multiple files, several matches, inverted and match entire lines flags PASSED
+
+GrepToolTest > One file, one match, multiple flags PASSED
+
+GrepToolTest > One file, several matches, match entire lines flag PASSED
+
+GrepToolTest > One file, one match, case-insensitive flag PASSED
+
+GrepToolTest > One file, one match, no flags PASSED
+
+GrepToolTest > One file, one match, print file names flag PASSED
+
+GrepToolTest > Multiple files, one match, multiple flags PASSED
+
+GrepToolTest > Multiple files, one match, match entire lines flag PASSED
+
+GrepToolTest > One file, one match, file flag takes precedence over line flag PASSED
+
+GrepToolTest > One file, several matches, inverted and match entire lines flags PASSED
+
+GrepToolTest > Multiple files, one match, print file names flag PASSED
+
+GrepToolTest > One file, several matches, case-insensitive flag PASSED
+
+GrepToolTest > Multiple files, several matches, case-insensitive flag PASSED
+
+GrepToolTest > One file, several matches, print line numbers flag PASSED
+
+GrepToolTest > One file, one match, match entire lines flag PASSED
+
+GrepToolTest > Multiple files, several matches, file flag takes precedence over line number flag PASSED
+
+GrepToolTest > One file, several matches, inverted flag PASSED
+
+GrepToolTest > One file, no matches, various flags PASSED
+
+GrepToolTest > One file, several matches, no flags PASSED
+
+GrepToolTest > Multiple files, one match, no flags PASSED
+
+GrepToolTest > One file, one match, print line numbers flag PASSED
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html
