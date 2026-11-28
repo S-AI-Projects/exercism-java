@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "valid_config": "accepted",
+    "invalid_fixtures": {
+      "missing-reference": {
+        "expected": "does not exist",
+        "actual": "files.example path does not exist: missing/NotThere.java",
+        "passed": true
+      },
+      "missing-test": {
+        "expected": "does not exist",
+        "actual": "files.test path does not exist: missing/NotThere.java",
+        "passed": true
+      },
+      "outside-exercise": {
+        "expected": "escapes exercise directory",
+        "actual": "files.example path escapes exercise directory: ../../outside.java",
+        "passed": true
+      }
+    }
+  },
+  "reference_tests": {
+    "expected": "all enabled cases pass; non-zero executed count",
+    "actual": {
+      "exit_code": 0,
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "executed": 5
+    }
+  }
+}

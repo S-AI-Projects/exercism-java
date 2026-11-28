@@ -1,0 +1,34 @@
+{
+  "exercise": "exercises/practice/nucleotide-count",
+  "resolved_files": {
+    "solution": [
+      "src/main/java/NucleotideCounter.java"
+    ],
+    "test": [
+      "src/test/java/NucleotideCounterTest.java"
+    ],
+    "example": [
+      ".meta/src/reference/java/NucleotideCounter.java"
+    ],
+    "invalidator": [
+      "build.gradle"
+    ]
+  },
+  "fixtures": {
+    "missing-reference": {
+      "expected": "does not exist",
+      "actual": "files.example path does not exist: missing/NotThere.java",
+      "passed": true
+    },
+    "missing-test": {
+      "expected": "does not exist",
+      "actual": "files.test path does not exist: missing/NotThere.java",
+      "passed": true
+    },
+    "outside-exercise": {
+      "expected": "escapes exercise directory",
+      "actual": "files.example path escapes exercise directory: ../../outside.java",
+      "passed": true
+    }
+  }
+}
