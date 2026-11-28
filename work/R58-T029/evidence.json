@@ -1,0 +1,29 @@
+{
+  "scenarios": {
+    "reference": {
+      "expected_exit_success": true,
+      "actual_return_code": 0,
+      "expected": "non-zero executed count",
+      "actual": "PASS: executed=26 skipped=0 command=./gradlew test --no-daemon"
+    },
+    "failing-reference": {
+      "expected_exit_success": false,
+      "actual_return_code": 1,
+      "expected": "non-zero exit",
+      "actual": "FAIL: Gradle returned 1"
+    },
+    "empty-selection": {
+      "expected_exit_success": false,
+      "actual_return_code": 1,
+      "expected": "non-zero exit",
+      "actual": "FAIL: Gradle returned 1"
+    }
+  },
+  "learner_hashes_before": {
+    "exercises/practice/intergalactic-transmission/src/main/java/IntergalacticTransmission.java": "0f88e106282632347d7135f90a77e3cfe999fe260327289c26a1ca4372f007ce"
+  },
+  "learner_hashes_after": {
+    "exercises/practice/intergalactic-transmission/src/main/java/IntergalacticTransmission.java": "0f88e106282632347d7135f90a77e3cfe999fe260327289c26a1ca4372f007ce"
+  },
+  "hashes_match": true
+}

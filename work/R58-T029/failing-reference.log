@@ -1,0 +1,47 @@
+FAIL: Gradle returned 1
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build
+
+> Task :compileJava FAILED
+Caught exception: Could not start the FSEvents stream: /private/var/folders/33/sfx8t4_x5sn5zcs437sz67_80000gn/T/R58-T029-harness-sm_adh3v/r58-t029-bw4__uek/intergalactic-transmission
+/private/var/folders/33/sfx8t4_x5sn5zcs437sz67_80000gn/T/R58-T029-harness-sm_adh3v/r58-t029-bw4__uek/intergalactic-transmission/src/main/java/IntergalacticTransmission.java:1: error: illegal start of type
+public class IntergalacticTransmission { this is deliberately not Java }
+                                         ^
+/private/var/folders/33/sfx8t4_x5sn5zcs437sz67_80000gn/T/R58-T029-harness-sm_adh3v/r58-t029-bw4__uek/intergalactic-transmission/src/main/java/IntergalacticTransmission.java:1: error: ';' expected
+public class IntergalacticTransmission { this is deliberately not Java }
+                                             ^
+/private/var/folders/33/sfx8t4_x5sn5zcs437sz67_80000gn/T/R58-T029-harness-sm_adh3v/r58-t029-bw4__uek/intergalactic-transmission/src/main/java/IntergalacticTransmission.java:1: error: ';' expected
+public class IntergalacticTransmission { this is deliberately not Java }
+                                                             ^
+/private/var/folders/33/sfx8t4_x5sn5zcs437sz67_80000gn/T/R58-T029-harness-sm_adh3v/r58-t029-bw4__uek/intergalactic-transmission/src/main/java/IntergalacticTransmission.java:1: error: ';' expected
+public class IntergalacticTransmission { this is deliberately not Java }
+                                                                      ^
+4 errors
+
+[Incubating] Problems report is available at: file:///private/var/folders/33/sfx8t4_x5sn5zcs437sz67_80000gn/T/R58-T029-harness-sm_adh3v/r58-t029-bw4__uek/intergalactic-transmission/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava' (registered by plugin class 'org.gradle.api.plugins.JavaBasePlugin').
+> Compilation failed; see the compiler output below.
+  /private/var/folders/33/sfx8t4_x5sn5zcs437sz67_80000gn/T/R58-T029-harness-sm_adh3v/r58-t029-bw4__uek/intergalactic-transmission/src/main/java/IntergalacticTransmission.java:1: error: illegal start of type
+  public class IntergalacticTransmission { this is deliberately not Java }
+                                           ^
+  /private/var/folders/33/sfx8t4_x5sn5zcs437sz67_80000gn/T/R58-T029-harness-sm_adh3v/r58-t029-bw4__uek/intergalactic-transmission/src/main/java/IntergalacticTransmission.java:1: error: ';' expected
+  public class IntergalacticTransmission { this is deliberately not Java }
+                                               ^
+  /private/var/folders/33/sfx8t4_x5sn5zcs437sz67_80000gn/T/R58-T029-harness-sm_adh3v/r58-t029-bw4__uek/intergalactic-transmission/src/main/java/IntergalacticTransmission.java:1: error: ';' expected
+  public class IntergalacticTransmission { this is deliberately not Java }
+                                                               ^
+  /private/var/folders/33/sfx8t4_x5sn5zcs437sz67_80000gn/T/R58-T029-harness-sm_adh3v/r58-t029-bw4__uek/intergalactic-transmission/src/main/java/IntergalacticTransmission.java:1: error: ';' expected
+  public class IntergalacticTransmission { this is deliberately not Java }
+                                                                        ^
+  4 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 1s
+1 actionable task: 1 executed
