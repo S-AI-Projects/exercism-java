@@ -1,0 +1,27 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build
+
+> Task :compileJava
+Caught exception: Could not start the FSEvents stream: /private/var/folders/33/sfx8t4_x5sn5zcs437sz67_80000gn/T/R58-T028-dzlhcjcm/nucleotide-count
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test
+
+NucleotideCounterTest > can count one nucleotide in single-character input PASSED
+
+NucleotideCounterTest > strand with multiple nucleotides PASSED
+
+NucleotideCounterTest > empty strand PASSED
+
+NucleotideCounterTest > strand with invalid nucleotides PASSED
+
+NucleotideCounterTest > strand with repeated nucleotide PASSED
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html
