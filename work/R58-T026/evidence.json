@@ -1,0 +1,9 @@
+{
+  "input": "All enabled tests in exercises/practice/darts/src/test/java/DartsTest.java",
+  "expected": "Reference and squared-distance alternative both pass the same non-zero test set.",
+  "actual": {
+    "reference": 13,
+    "alternative": 13,
+    "failures": 0
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "task": "R58-T026",
+  "exercise": "darts",
+  "candidate": "alternative",
+  "command": "./gradlew test --no-daemon",
+  "exit_code": 0,
+  "tests": 13,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "executed": 13
+}
