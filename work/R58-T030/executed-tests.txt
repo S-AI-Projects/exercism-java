@@ -1,0 +1,25 @@
+Multiple files, no matches, various flags
+Multiple files, one match, match entire lines flag
+Multiple files, one match, multiple flags
+Multiple files, one match, no flags
+Multiple files, one match, print file names flag
+Multiple files, several matches, case-insensitive flag
+Multiple files, several matches, file flag takes precedence over line number flag
+Multiple files, several matches, inverted and match entire lines flags
+Multiple files, several matches, inverted flag
+Multiple files, several matches, no flags
+Multiple files, several matches, print line numbers flag
+One file, no matches, various flags
+One file, one match, case-insensitive flag
+One file, one match, file flag takes precedence over line flag
+One file, one match, match entire lines flag
+One file, one match, multiple flags
+One file, one match, no flags
+One file, one match, print file names flag
+One file, one match, print line numbers flag
+One file, several matches, case-insensitive flag
+One file, several matches, inverted and match entire lines flags
+One file, several matches, inverted flag
+One file, several matches, match entire lines flag
+One file, several matches, no flags
+One file, several matches, print line numbers flag

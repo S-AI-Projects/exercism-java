@@ -1,0 +1,69 @@
+{
+  "input": "All enabled grep reference tests; three named contract cases are checked explicitly.",
+  "expected": "All cases pass; selected outputs match the exercise assertions.",
+  "actual": {
+    "junit": {
+      "tests": 25,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "executed": 25
+    },
+    "selected_cases": {
+      "oneFileNoMatchesVariousFlags": {
+        "display_name": "One file, no matches, various flags",
+        "input": {
+          "pattern": "Gandalf",
+          "flags": [
+            "-n",
+            "-l",
+            "-x",
+            "-i"
+          ],
+          "files": [
+            "iliad.txt"
+          ]
+        },
+        "expected_output": "",
+        "actual": "",
+        "status": "JUnit case passed against the maintained reference"
+      },
+      "oneFileOneMatchFileFlagTakesPrecedenceOverLineFlag": {
+        "display_name": "One file, one match, file flag takes precedence over line flag",
+        "input": {
+          "pattern": "ten",
+          "flags": [
+            "-n",
+            "-l"
+          ],
+          "files": [
+            "iliad.txt"
+          ]
+        },
+        "expected_output": "iliad.txt",
+        "actual": "iliad.txt",
+        "status": "JUnit case passed against the maintained reference"
+      },
+      "multipleFilesSeveralMatchesFileFlagTakesPrecedenceOverLineNumberFlag": {
+        "display_name": "Multiple files, several matches, file flag takes precedence over line number flag",
+        "input": {
+          "pattern": "who",
+          "flags": [
+            "-n",
+            "-l"
+          ],
+          "files": [
+            "iliad.txt",
+            "midsummer-night.txt",
+            "paradise-lost.txt"
+          ]
+        },
+        "expected_output": "iliad.txt\nparadise-lost.txt",
+        "actual": "iliad.txt\nparadise-lost.txt",
+        "status": "JUnit case passed against the maintained reference"
+      }
+    }
+  },
+  "learner_hash_before": "dfbb561d050877d042de4d10cf4571afb9dc30ff3fd0a8f54031e8f797388e7b",
+  "learner_hash_after": "dfbb561d050877d042de4d10cf4571afb9dc30ff3fd0a8f54031e8f797388e7b"
+}
