@@ -1,0 +1,70 @@
+PASS: executed=26 skipped=0 command=./gradlew test --no-daemon
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build
+
+> Task :compileJava
+Caught exception: Could not start the FSEvents stream: /private/var/folders/33/sfx8t4_x5sn5zcs437sz67_80000gn/T/R58-T029-harness-sm_adh3v/r58-t029-ylbo7ymm/intergalactic-transmission
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test
+
+IntergalacticTransmissionTest > last byte has wrong parity PASSED
+
+IntergalacticTransmissionTest > 0x05 is transmitted as 0x0581 PASSED
+
+IntergalacticTransmissionTest > 0xe2566500 is decoded to 0xe2ad90 PASSED
+
+IntergalacticTransmissionTest > seven byte message PASSED
+
+IntergalacticTransmissionTest > eight byte message PASSED
+
+IntergalacticTransmissionTest > calculate transmit sequences PASSED
+
+IntergalacticTransmissionTest > 0x2881 is decoded to 0x29 PASSED
+
+IntergalacticTransmissionTest > second byte has wrong parity PASSED
+
+IntergalacticTransmissionTest > zero message PASSED
+
+IntergalacticTransmissionTest > at 7 bytes long, no padding is required PASSED
+
+IntergalacticTransmissionTest > wrong parity on 16th byte PASSED
+
+IntergalacticTransmissionTest > 0x0581 is decoded to 0x05 PASSED
+
+IntergalacticTransmissionTest > first byte has wrong parity PASSED
+
+IntergalacticTransmissionTest > 0x0300 is decoded to 0x02 PASSED
+
+IntergalacticTransmissionTest > 0xc001c0de is transmitted as 0xc000711be1 PASSED
+
+IntergalacticTransmissionTest > 0x00 is transmitted as 0x0000 PASSED
+
+IntergalacticTransmissionTest > twenty byte message PASSED
+
+IntergalacticTransmissionTest > 0x02 is transmitted as 0x0300 PASSED
+
+IntergalacticTransmissionTest > 0x06 is transmitted as 0x0600 PASSED
+
+IntergalacticTransmissionTest > six byte message PASSED
+
+IntergalacticTransmissionTest > 0xcf4b00 is decoded to 0xce94 PASSED
+
+IntergalacticTransmissionTest > 0x29 is transmitted as 0x2881 PASSED
+
+IntergalacticTransmissionTest > twenty byte message PASSED
+
+IntergalacticTransmissionTest > eight byte message PASSED
+
+IntergalacticTransmissionTest > empty message PASSED
+
+IntergalacticTransmissionTest > six byte message PASSED
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html
