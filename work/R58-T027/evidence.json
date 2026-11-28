@@ -1,0 +1,14 @@
+{
+  "input": "Primitive value 7, then null Integer unboxed to int",
+  "expected": "digit=7, boxed=7\nnull unboxing throws NullPointerException\n",
+  "actual": "digit=7, boxed=7\nnull unboxing throws NullPointerException\n",
+  "exit_code": 0,
+  "junit": {
+    "exit_code": 0,
+    "tests": 20,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "executed": 20
+  }
+}

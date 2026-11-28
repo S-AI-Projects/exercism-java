@@ -1,0 +1,57 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build
+
+> Task :compileJava
+Caught exception: Could not start the FSEvents stream: /private/var/folders/33/sfx8t4_x5sn5zcs437sz67_80000gn/T/R58-T027-gjwg774f/all-your-base
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test
+
+BaseConverterTest > single decimal to binary PASSED
+
+BaseConverterTest > decimal to binary PASSED
+
+BaseConverterTest > input base is one PASSED
+
+BaseConverterTest > binary to single decimal PASSED
+
+BaseConverterTest > input base is zero PASSED
+
+BaseConverterTest > leading zeros PASSED
+
+BaseConverterTest > trinary to hexadecimal PASSED
+
+BaseConverterTest > hexadecimal to trinary PASSED
+
+BaseConverterTest > output base is zero PASSED
+
+BaseConverterTest > empty list PASSED
+
+BaseConverterTest > single zero PASSED
+
+BaseConverterTest > binary to multiple decimal PASSED
+
+BaseConverterTest > output base is negative PASSED
+
+BaseConverterTest > 15-bit integer PASSED
+
+BaseConverterTest > single bit one to decimal PASSED
+
+BaseConverterTest > invalid positive digit PASSED
+
+BaseConverterTest > multiple zeros PASSED
+
+BaseConverterTest > negative digit PASSED
+
+BaseConverterTest > input base is negative PASSED
+
+BaseConverterTest > output base is one PASSED
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html
